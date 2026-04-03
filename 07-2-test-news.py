@@ -15,5 +15,5 @@ for t in temp:
 
 
 
-# print('삼성전자 주가:',stock)
+
 

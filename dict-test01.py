@@ -1,0 +1,73 @@
+m1 = {"name":"어벤저스 엔드게임", "type":"히어로 무비"}
+# print(m1)
+#학생정보
+st1 = {"name": "홍길동", "hakbun":1120}
+print(st1["name"]) #홍길동
+print(st1["hakbun"]) #1120
+
+scoreDict = {
+    "홍길동": {"guk":80,"math":70,"eng":90}, 
+    "김길동": {"guk":70,"math":70,"eng":90},
+            }
+print(scoreDict["홍길동"]) #[80,70,90]
+#문제발생. 홍길동의 수학점수를 알수없어요.
+#구조변경하세요
+
+print(scoreDict["홍길동"]["guk"])
+print("홍길동의 수학점수",scoreDict["홍길동"]["math"]) # 80
+
+# print(scoreDict["홍길동"]["gk"])
+
+n="홍길동"
+#키에는 immutable object(객체지향)만 쓸 수 있음 / 한번 값을 정하면 중간에 수정,삭제 안되는 객체
+# object: 할당받은 메모리 공간
+dict1 = {
+    n:[90]  #문자에 따옴표를 안 하면 변수로서 사용하겠다는 것. 
+}
+
+print(dict1)
+
+dict2 = {
+    "abc":90   # 리스트(수정/삭제 가능)는 키에 쓰면 안 되나, ( )튜플:수정불가은 사용 가능
+}
+
+dict3 = dict()  #빈 사전
+print(dict3) 
+dict3["a"]=70
+dict3["b"]=80
+print(dict3) 
+dict3["a"]=100  #뒤에 정의한 값을 덮어씀
+print(dict3) 
+
+del dict3['a']
+print('삭제후',dict3)
+# del dict3['a']
+
+###학생점수관리
+
+# scores = dict()
+# scores["홍길동"] = {
+#     'guk':70, 'math':80, 'eng':70
+# }
+# scores["박길동"] = {
+#     'guk':80, 'math':90, 'eng':70
+# }
+# name = input('학생이름>>')
+# if name in scores:
+#     print(f'{name}의 점수 {scores[name]}')
+# else:
+#     print(f'{name}은 미등록학생')    
+
+# value = scores.get(name)
+# if value == None:
+#     print(f'{name}은 미등록학생')    
+# else:
+#     print(f'{name}의 점수 {scores[name]}')
+
+### 
+scores2 = {
+    "홍":70, "김":80, "강":75, "권":90
+}
+
+for k in scores2:
+    print(f'{k} {scores2[k]}')
